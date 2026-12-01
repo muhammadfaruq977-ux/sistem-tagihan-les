@@ -176,6 +176,21 @@ export default function HalamanUtama() {
               <p className={`mt-1 font-semibold ${t.judul}`}>Jl. Hidayatullah No. 6 Lingk. Dasan Sari Kel. Kebon Sari, Kec. Ampenan, Kota Mataram, NTB</p>
             </div>
           </div>
+
+          <div className="mt-6 border-t border-blue-500/15 pt-5 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold">
+            <Link href="/faq" className="text-blue-500 hover:underline">
+              FAQ
+            </Link>
+            <Link href="/terms-and-conditions" className="text-blue-500 hover:underline">
+              Syarat &amp; Ketentuan
+            </Link>
+            <Link href="/refund-policy" className="text-blue-500 hover:underline">
+              Kebijakan Pengembalian Dana (Refund Policy)
+            </Link>
+            <Link href="/kontak" className="text-blue-500 hover:underline">
+              Kontak
+            </Link>
+          </div>
         </footer>
 
         <p className={`mt-10 text-[11px] tracking-[0.3em] ${t.sub}`}>BAYAR &nbsp;•&nbsp; CEK &nbsp;•&nbsp; BELAJAR</p>
